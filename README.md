@@ -89,7 +89,7 @@ Example layout:
 ✅ Example Output
 ✅ Student registered successfully!
 📋 Registered Students:
-ID: RA2411003011459, Name: S. Thiru Karthick, Age: 19, Email: thirukarthick2006@gmail.com, Course: B.Tech 
+ID: RA2411003011476, Name: M.saiganesh, Age: 18, Email: sm1931@srmist.edu.in, Course: B.Tech 
 
 🏁 Project Status
 
